@@ -140,7 +140,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       name: payload.name.trim(),
       email: payload.email.trim(),
       password: payload.password,
-      role: payload.role,
+      requestedRole: payload.role,
     } as Parameters<typeof authClient.signUp.email>[0]);
 
     if (result.error) {
