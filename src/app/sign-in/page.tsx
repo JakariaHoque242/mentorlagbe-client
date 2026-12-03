@@ -3,7 +3,7 @@
 import React, { Suspense, useState } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
-import { Eye, EyeOff, KeyRound, Lock, Mail } from "lucide-react";
+import { Eye, EyeOff, Lock, Mail } from "lucide-react";
 import { toast } from "sonner";
 import { useAuth } from "@/context/AuthContext";
 import { Button } from "@/components/ui/Button";
@@ -11,12 +11,6 @@ import { BrandLogo } from "@/components/ui/BrandLogo";
 import { getDashboardPath } from "@/lib/utils";
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-const DEMO_ACCOUNTS = [
-  { label: "Student", email: "student@mentorlagbe.com", pass: "Student@1234" },
-  { label: "Tutor", email: "tutor@mentorlagbe.com", pass: "Tutor@1234" },
-  { label: "Admin", email: "admin@mentorlagbe.com", pass: "Admin@1234" },
-];
 
 function SignInContent() {
   const router = useRouter();
@@ -146,30 +140,6 @@ function SignInContent() {
             Sign In
           </Button>
         </form>
-
-        {/* Demo Credential Quick-Fill for Evaluators */}
-        <div className="mt-6 rounded-2xl border border-stone-200 bg-stone-50/80 p-3.5 dark:border-slate-800 dark:bg-slate-800/40">
-          <div className="flex items-center gap-1.5 text-xs font-semibold text-stone-600 dark:text-slate-300">
-            <KeyRound className="h-3.5 w-3.5 text-emerald-700 dark:text-emerald-400" />
-            Quick Fill Demo Accounts
-          </div>
-          <div className="mt-2.5 grid grid-cols-3 gap-2">
-            {DEMO_ACCOUNTS.map((acc) => (
-              <button
-                key={acc.label}
-                type="button"
-                onClick={() => {
-                  setEmail(acc.email);
-                  setPassword(acc.pass);
-                  toast.info(`Filled ${acc.label} demo credentials.`);
-                }}
-                className="rounded-xl border border-stone-200 bg-white py-1.5 text-xs font-semibold text-stone-700 transition-colors hover:border-emerald-500 hover:text-emerald-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 cursor-pointer"
-              >
-                {acc.label}
-              </button>
-            ))}
-          </div>
-        </div>
 
         {/* Optional Google Social Login (shown only when Google OAuth is configured) */}
         {process.env.NEXT_PUBLIC_GOOGLE_AUTH_ENABLED === "true" && (
