@@ -85,15 +85,11 @@ export function SubjectsAndTestimonialsSection({
     <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
       {/* Top Subjects */}
       <div className="mx-auto max-w-2xl text-center">
-        <p className="text-xs font-bold uppercase tracking-widest text-emerald-700 dark:text-emerald-400">
-          Explore Categories
-        </p>
-        <h2 className="mt-2 font-display text-3xl font-extrabold text-stone-900 dark:text-white sm:text-4xl">
-          Top Subjects &amp; Specialties
+        <h2 className="font-display text-3xl font-extrabold text-stone-900 dark:text-white sm:text-4xl">
+          Popular Subjects
         </h2>
         <p className="mt-3 text-base text-stone-600 dark:text-slate-400">
-          Jump straight into verified mentorship batches tailored to your exact
-          academic goal.
+          Pick a subject to see available tutors, schedules, and monthly fees.
         </p>
       </div>
 
@@ -143,11 +139,8 @@ export function SubjectsAndTestimonialsSection({
       {/* Testimonials */}
       <div className="mt-20">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-xs font-bold uppercase tracking-widest text-emerald-700 dark:text-emerald-400">
-            Community Voices
-          </p>
-          <h2 className="mt-2 font-display text-3xl font-extrabold text-stone-900 dark:text-white sm:text-4xl">
-            Trusted by Students &amp; Educators
+          <h2 className="font-display text-3xl font-extrabold text-stone-900 dark:text-white sm:text-4xl">
+            What Students &amp; Tutors Say
           </h2>
         </div>
 

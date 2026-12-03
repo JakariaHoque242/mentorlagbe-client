@@ -145,15 +145,12 @@ function BrowseTuitionsContent() {
       {/* Page Header */}
       <section className="border-b border-stone-200 bg-white py-12 dark:border-slate-800 dark:bg-[#0d141a]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <p className="text-xs font-bold uppercase tracking-widest text-emerald-700 dark:text-emerald-400">
-            Verified Directory
-          </p>
-          <h1 className="mt-2 font-display text-3xl font-extrabold text-stone-900 dark:text-white sm:text-4xl">
-            Browse Approved Tuitions
+          <h1 className="font-display text-3xl font-extrabold text-stone-900 dark:text-white sm:text-4xl">
+            Browse Tuitions
           </h1>
           <p className="mt-2 max-w-2xl text-base text-stone-600 dark:text-slate-400">
-            Filter Admin-approved online cohorts and local home tuition batches
-            by subject, class level, mode, and monthly budget.
+            Search approved online and offline tuition batches by subject, class
+            level, location, or monthly fee.
           </p>
 
           {/* Search & Filter Toolbar */}

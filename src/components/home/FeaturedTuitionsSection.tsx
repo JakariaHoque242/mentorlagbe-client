@@ -59,22 +59,19 @@ export function FeaturedTuitionsSection({
     <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
       <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
         <div>
-          <p className="text-xs font-bold uppercase tracking-widest text-emerald-700 dark:text-emerald-400">
-            Featured Batches
-          </p>
-          <h2 className="mt-2 font-display text-3xl font-extrabold text-stone-900 dark:text-white sm:text-4xl">
+          <h2 className="font-display text-3xl font-extrabold text-stone-900 dark:text-white sm:text-4xl">
             Latest Approved Tuitions
           </h2>
           <p className="mt-2 max-w-2xl text-base text-stone-600 dark:text-slate-400">
-            Hand-moderated online and home mentorship batches published by
-            verified tutors across Bangladesh.
+            Recently approved online and home tuition batches from tutors on
+            MentorLagbe.
           </p>
         </div>
         <Link
           href="/tuitions"
           className={buttonClasses({ variant: "outline", size: "md" })}
         >
-          View All Tuitions
+          Browse All Tuitions
           <ArrowRight className="h-4 w-4" />
         </Link>
       </div>

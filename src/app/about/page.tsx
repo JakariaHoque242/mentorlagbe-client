@@ -42,16 +42,13 @@ export default function AboutPage() {
     <div>
       <section className="border-b border-stone-200 bg-[#fafaf8] py-16 dark:border-slate-800 dark:bg-[#0a1014] lg:py-20">
         <div className="mx-auto max-w-5xl px-4 text-center sm:px-6 lg:px-8">
-          <p className="text-xs font-bold uppercase tracking-widest text-emerald-700 dark:text-emerald-400">
+          <h1 className="font-display text-4xl font-extrabold text-stone-900 dark:text-white sm:text-5xl">
             About MentorLagbe
-          </p>
-          <h1 className="mt-3 font-display text-4xl font-extrabold text-stone-900 dark:text-white sm:text-5xl">
-            A Structured Ecosystem for Modern Tuition &amp; Mentorship
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-stone-600 dark:text-slate-400 sm:text-lg">
-            Students and parents shouldn&apos;t have to gamble on unverified posts,
-            and great tutors deserve clean tools to grow their batches.
-            MentorLagbe brings both sides together with built-in transparency.
+            Finding a reliable tutor should not depend on random social media
+            posts, and good teachers deserve a simple way to organize their
+            batches and applications in one place.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
             <Link

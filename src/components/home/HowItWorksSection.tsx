@@ -45,15 +45,12 @@ export function HowItWorksSection() {
     >
       <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-xs font-bold uppercase tracking-widest text-emerald-700 dark:text-emerald-400">
-            Simple Workflow
-          </p>
-          <h2 className="mt-2 font-display text-3xl font-extrabold text-stone-900 dark:text-white sm:text-4xl">
+          <h2 className="font-display text-3xl font-extrabold text-stone-900 dark:text-white sm:text-4xl">
             How MentorLagbe Works
           </h2>
           <p className="mt-3 text-base leading-relaxed text-stone-600 dark:text-slate-400">
-            Built for clarity and trust — whether you are booking a home physics
-            mentor or launching an online coding cohort.
+            A straightforward process for students finding a tutor and tutors
+            managing their batches.
           </p>
         </div>
 

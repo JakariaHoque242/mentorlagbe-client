@@ -1,6 +1,5 @@
 import React from "react";
 import type { Metadata } from "next";
-import { ShieldCheck } from "lucide-react";
 import { PricingSection } from "@/components/home/PricingSection";
 
 export const metadata: Metadata = {
@@ -33,16 +32,12 @@ export default function PricingPage() {
     <div>
       <section className="border-b border-stone-200 bg-[#fafaf8] py-14 dark:border-slate-800 dark:bg-[#0a1014]">
         <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3.5 py-1 text-xs font-bold text-emerald-800 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300">
-            <ShieldCheck className="h-3.5 w-3.5" />
-            Secured by Stripe Checkout
-          </span>
-          <h1 className="mt-4 font-display text-4xl font-extrabold text-stone-900 dark:text-white sm:text-5xl">
-            Unlock Full Potential with MentorLagbe Pro
+          <h1 className="font-display text-4xl font-extrabold text-stone-900 dark:text-white sm:text-5xl">
+            Plans &amp; Pricing
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-stone-600 dark:text-slate-400">
-            Whether you are growing your teaching cohorts or shortlisting the
-            right mentors, our plans scale smoothly with your goals.
+            Use MentorLagbe free or upgrade with a one-time Stripe payment for
+            unlimited tutor listings or unlimited student bookmarks.
           </p>
         </div>
       </section>

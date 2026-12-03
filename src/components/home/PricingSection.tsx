@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { useRouter } from "next/navigation";
-import { Check, CreditCard, Crown, Sparkles } from "lucide-react";
+import { Check, CreditCard, Crown } from "lucide-react";
 import { toast } from "sonner";
 import { useAuth } from "@/context/AuthContext";
 import { apiFetch } from "@/lib/api";
@@ -130,15 +130,12 @@ export function PricingSection() {
     >
       <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-xs font-bold uppercase tracking-widest text-emerald-700 dark:text-emerald-400">
-            Transparent Pricing
-          </p>
-          <h2 className="mt-2 font-display text-3xl font-extrabold text-stone-900 dark:text-white sm:text-4xl">
+          <h2 className="font-display text-3xl font-extrabold text-stone-900 dark:text-white sm:text-4xl">
             Simple Free &amp; Pro Plans
           </h2>
           <p className="mt-3 text-base text-stone-600 dark:text-slate-400">
-            Start completely free. Upgrade anytime with secure Stripe Checkout
-            to unlock unlimited postings or unlimited bookmarks.
+            Start free. Upgrade anytime through Stripe Checkout if you need
+            unlimited tuition posts or unlimited saved bookmarks.
           </p>
         </div>
 
@@ -154,16 +151,14 @@ export function PricingSection() {
                 key={plan.id}
                 className={
                   plan.featured
-                    ? "relative flex h-full flex-col rounded-3xl border-2 border-emerald-600 bg-white p-8 shadow-xl shadow-emerald-950/10 dark:border-emerald-500 dark:bg-slate-900"
+                    ? "relative flex h-full flex-col rounded-3xl border-2 border-emerald-600 bg-white p-8 shadow-lg shadow-emerald-950/5 dark:border-emerald-500 dark:bg-slate-900"
                     : "relative flex h-full flex-col rounded-3xl border border-stone-200 bg-[#fafaf8] p-8 dark:border-slate-800 dark:bg-slate-900/80"
                 }
               >
                 <div className="flex items-center justify-between gap-2">
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-800 dark:bg-emerald-950/70 dark:text-emerald-300">
-                    {plan.featured ? (
+                  <span className="inline-flex items-center gap-1.5 rounded-lg bg-stone-100 px-2.5 py-1 text-xs font-semibold text-stone-700 dark:bg-slate-800 dark:text-slate-300">
+                    {plan.featured && (
                       <Crown className="h-3.5 w-3.5 text-amber-500" />
-                    ) : (
-                      <Sparkles className="h-3.5 w-3.5" />
                     )}
                     {plan.badge}
                   </span>
