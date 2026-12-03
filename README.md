@@ -3,8 +3,8 @@
 **MentorLagbe** is a full-stack role-based tuition and mentorship platform built with **Next.js 15 (App Router), TypeScript, Tailwind CSS v4, BetterAuth, JWT, ImgBB, and Stripe**. It connects verified tutors offering subject-wise batches or 1-on-1 mentorship with students seeking structured academic guidance, while Admins moderate tuition posts, manage roles, and monitor Stripe subscription revenue.
 
 ## Live URL
-- **Live Client Site:** `https://mentorlagbe-client.vercel.app` *(update after Vercel deployment)*
-- **Live Server API:** `https://mentorlagbe-server.vercel.app` *(update after Vercel deployment)*
+- **Live Client Site:** https://mentorlagbe-client-phi-two.vercel.app
+- **Live Server API:** https://mentorlagbe-server-sigma.vercel.app
 
 ## Demo Credentials (Seeded Accounts)
 > Seeded via `npm run seed` in `mentorlagbe-server`. Quick-fill buttons are also available on the `/sign-in` page.
