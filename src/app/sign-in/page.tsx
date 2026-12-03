@@ -171,23 +171,25 @@ function SignInContent() {
           </div>
         </div>
 
-        {/* Optional Google Social Login */}
-        <div className="mt-5">
-          <div className="relative flex items-center justify-center text-xs text-stone-400">
-            <span className="w-full border-t border-stone-200 dark:border-slate-800" />
-            <span className="shrink-0 bg-white px-3 dark:bg-slate-900">or</span>
-            <span className="w-full border-t border-stone-200 dark:border-slate-800" />
+        {/* Optional Google Social Login (shown only when Google OAuth is configured) */}
+        {process.env.NEXT_PUBLIC_GOOGLE_AUTH_ENABLED === "true" && (
+          <div className="mt-5">
+            <div className="relative flex items-center justify-center text-xs text-stone-400">
+              <span className="w-full border-t border-stone-200 dark:border-slate-800" />
+              <span className="shrink-0 bg-white px-3 dark:bg-slate-900">or</span>
+              <span className="w-full border-t border-stone-200 dark:border-slate-800" />
+            </div>
+            <Button
+              type="button"
+              variant="outline"
+              size="md"
+              onClick={handleGoogleLogin}
+              className="mt-4 w-full"
+            >
+              Continue with Google
+            </Button>
           </div>
-          <Button
-            type="button"
-            variant="outline"
-            size="md"
-            onClick={handleGoogleLogin}
-            className="mt-4 w-full"
-          >
-            Continue with Google
-          </Button>
-        </div>
+        )}
 
         <p className="mt-6 text-center text-sm text-stone-600 dark:text-slate-400">
           New to MentorLagbe?{" "}
